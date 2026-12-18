@@ -60,16 +60,16 @@ ForgeMiner Studio собирает всё, что умеет ForgeMiner, в од
 
 [**Релизы**](https://github.com/0xHashRaptor/ForgeMinerStudio/releases) → `ForgeMinerStudio-<версия>-windows.zip`. Распакуй в любую папку и запусти `ForgeMinerStudio.exe`.
 
-Внутри — официальный пакет [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) для Windows той же версии **без изменений**, рядом с `forge.exe` добавлены Studio и инструкции:
+Внутри — Studio, инструкции и майнер, который она запускает, байт в байт из официального релиза [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) для Windows той же версии:
 
 | В архиве | Что это |
 |---|---|
 | `ForgeMinerStudio.exe` | Сама программа |
-| `forge.exe`, `neb-datasets.bin`, папки монет с батниками, `README.txt` | Сам ForgeMiner, байт в байт как в его релизе: у `forge.exe` тот же SHA-256 |
+| `forge.exe`, `neb-datasets.bin` | Сам ForgeMiner и наборы данных NEB, как в его релизе: у `forge.exe` тот же SHA-256 |
 | `Studio - инструкция.txt`, `Studio - разгон.txt`, `Studio - калькулятор.txt` | Подробные инструкции |
 | `Studio - guide (English).txt` | Инструкция на английском |
 
-Батники работают как раньше, так что Studio и батники можно использовать вместе.
+Папки монет с готовыми батниками — в архиве [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases). Studio они не нужны, а любую свою настройку она сама сохранит в `.bat`.
 
 ## Быстрый старт
 
@@ -184,7 +184,7 @@ certutil -hashfile ForgeMinerStudio-<версия>-windows.zip SHA256
 ## Вопросы и ответы
 
 **Нужна ли Studio, чтобы майнить на ForgeMiner?**
-Нет. Батники в папках монет работают как раньше; Studio — окно поверх того же `forge.exe`.
+Нет. В архиве [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) есть батники для каждой монеты и пула; Studio — окно поверх того же `forge.exe`.
 
 **Можно взять ForgeMiner, который у меня уже есть?**
 Да. При первом запуске нажми **Найти на ПК** или **Указать forge.exe…**. Studio покажет версию каждой найденной копии; неофициальная сборка будет помечена, и решать, доверять ли ей, тебе. **Скачать ForgeMiner…** загрузит официальный релиз с проверкой SHA-256.

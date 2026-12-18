@@ -60,16 +60,16 @@ ForgeMiner Studio puts everything ForgeMiner can do into one window. You choose 
 
 [**Releases**](https://github.com/0xHashRaptor/ForgeMinerStudio/releases) → `ForgeMinerStudio-<version>-windows.zip`. Unpack it anywhere and run `ForgeMinerStudio.exe`.
 
-The archive is the official [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) Windows package of the same version, **unchanged**, with Studio and its guides added next to `forge.exe`:
+The archive holds Studio, its guides and the miner it runs, taken byte for byte from the official [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) Windows release of the same version:
 
 | In the archive | What it is |
 |---|---|
 | `ForgeMinerStudio.exe` | The app |
-| `forge.exe`, `neb-datasets.bin`, coin folders with `.bat` launchers, `README.txt` | ForgeMiner itself, byte for byte as in its release: `forge.exe` has the same SHA-256 |
+| `forge.exe`, `neb-datasets.bin` | ForgeMiner itself and its NEB datasets, as in its release: `forge.exe` has the same SHA-256 |
 | `Studio - guide (English).txt` | The guide in English |
 | `Studio - инструкция.txt`, `Studio - разгон.txt`, `Studio - калькулятор.txt` | Detailed guides in Russian |
 
-The `.bat` launchers keep working as before, so you can use Studio and batch files side by side.
+The coin folders with ready `.bat` launchers are in the [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) download. Studio does not need them, and it saves any setup of yours as a `.bat` too.
 
 ## Quick start
 
@@ -184,7 +184,7 @@ The `forge.exe` inside has the same SHA-256 as the one in the ForgeMiner release
 ## FAQ
 
 **Do I need Studio to mine with ForgeMiner?**
-No. The `.bat` files in the coin folders work as before; Studio is a window on top of the same `forge.exe`.
+No. The [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) download has `.bat` launchers for every coin and pool; Studio is a window on top of the same `forge.exe`.
 
 **Can I use a ForgeMiner I already have?**
 Yes. On the first start choose **Search this PC** or **Select forge.exe…**. Studio shows the version of every copy it finds; a copy that is not an official build is marked so, and you decide whether to trust it. **Download ForgeMiner…** fetches the official release with its SHA-256 checked.
