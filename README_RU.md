@@ -60,6 +60,8 @@ ForgeMiner Studio собирает всё, что умеет ForgeMiner, в од
 
 [**Релизы**](https://github.com/0xHashRaptor/ForgeMinerStudio/releases) → `ForgeMinerStudio-<версия>-windows.zip`. Распакуй в любую папку и запусти `ForgeMinerStudio.exe`.
 
+**Версия 2.2.0:** [ForgeMinerStudio-2.2.0-windows.zip](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.0/ForgeMinerStudio-2.2.0-windows.zip) · [SHA256SUMS](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.0/SHA256SUMS) · [что нового](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/tag/v2.2.0)
+
 Внутри — Studio, инструкции и майнер, который она запускает, байт в байт из официального релиза [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) для Windows той же версии:
 
 | В архиве | Что это |

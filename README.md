@@ -60,6 +60,8 @@ ForgeMiner Studio puts everything ForgeMiner can do into one window. You choose 
 
 [**Releases**](https://github.com/0xHashRaptor/ForgeMinerStudio/releases) → `ForgeMinerStudio-<version>-windows.zip`. Unpack it anywhere and run `ForgeMinerStudio.exe`.
 
+**Version 2.2.0:** [ForgeMinerStudio-2.2.0-windows.zip](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.0/ForgeMinerStudio-2.2.0-windows.zip) · [SHA256SUMS](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.0/SHA256SUMS) · [what's new](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/tag/v2.2.0)
+
 The archive holds Studio, its guides and the miner it runs, taken byte for byte from the official [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) Windows release of the same version:
 
 | In the archive | What it is |
