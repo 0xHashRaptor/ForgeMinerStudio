@@ -8,7 +8,7 @@
 <p align="center"><b>The Windows app for <a href="https://github.com/0xHashRaptor/ForgeMiner">ForgeMiner</a>: pick a coin, a pool and a wallet and mine without batch files, watch every card live, overclock with or without mining, and see what each coin earns on your cards.</b></p>
 
 <p align="center">
-  <a href="https://github.com/0xHashRaptor/ForgeMinerStudio/releases"><img src="assets/badge_version.svg" alt="version 2.2.0"></a>
+  <a href="https://github.com/0xHashRaptor/ForgeMinerStudio/releases"><img src="assets/badge_version.svg" alt="version 2.2.1"></a>
   <a href="#download"><img src="assets/badge_platform.svg" alt="platform: Windows 10 | 11"></a>
   <a href="#requirements"><img src="assets/badge_gpu.svg" alt="GPU: NVIDIA Pascal–RTX 50 + CMP | AMD RX 400–9000"></a>
 </p>
@@ -53,14 +53,14 @@ ForgeMiner Studio puts everything ForgeMiner can do into one window. You choose 
 
 - **Mining is done by `forge.exe`**, exactly as with a `.bat` file. Studio sets it up, starts it, stops it and puts the card settings back.
 - **Opening Studio only reads the cards.** Mining starts and settings change only when you press **Start miner** or **Apply**.
-- **The same version as ForgeMiner.** Studio 2.2.0 comes with ForgeMiner 2.2.0, and every new ForgeMiner release brings a Studio of the same number.
+- **The same version as ForgeMiner.** Studio 2.2.1 comes with ForgeMiner 2.2.1, and every new ForgeMiner release brings a Studio of the same number.
 - English and Russian, light and dark theme. On the first start Studio speaks Russian on a Russian Windows and English everywhere else; the switch at the bottom of the menu changes it at any time.
 
 ## Download
 
 [**Releases**](https://github.com/0xHashRaptor/ForgeMinerStudio/releases) → `ForgeMinerStudio-<version>-windows.zip`. Unpack it anywhere and run `ForgeMinerStudio.exe`.
 
-**Version 2.2.0:** [ForgeMinerStudio-2.2.0-windows.zip](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.0/ForgeMinerStudio-2.2.0-windows.zip) · [SHA256SUMS](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.0/SHA256SUMS) · [what's new](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/tag/v2.2.0)
+**Version 2.2.1:** [ForgeMinerStudio-2.2.1-windows.zip](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.1/ForgeMinerStudio-2.2.1-windows.zip) · [SHA256SUMS](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.1/SHA256SUMS) · [what's new](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/tag/v2.2.1)
 
 The archive holds Studio, its guides and the miner it runs, taken byte for byte from the official [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) Windows release of the same version:
 
@@ -89,7 +89,7 @@ One menu on the left for every page; the bar at the top shows what the miner is 
 
 <p align="center"><img src="assets/screens/en/setup.png" width="800" alt="Mining setup"></p>
 
-- **Simple**: 16 coins, each pool with all its servers, regions and TCP / TLS ports, the fastest server picked by itself (or by hand), the wallet, and a card overclock that the miner applies at the start and takes back when it stops.
+- **Simple**: 17 coins, each pool with all its servers, regions and TCP / TLS ports, the fastest server picked by itself (or by hand), the wallet, and a card overclock that the miner applies at the start and takes back when it stops.
 - **Detailed**: every ForgeMiner option on one screen: per-card overclock and fans, temperature limits, the auto-tuner, NEB with a second coin and its share of time, the watchdog for a card that hangs (`--watchdog`), a share of the GPU for a PC people use (`--gpu-usage`), a video memory limit (`--vram-limit`), the monitor rate while mining (`--display-hz`), the API and more.
 - **Profiles**: save a setup as a `.forgeoc` file and start it from Home with one click, or export it as a `.bat` to run without Studio.
 
@@ -148,21 +148,21 @@ For each rule choose **Off**, **Warn** or **Stop miner**:
 <p align="center"><img src="assets/screens/en/health.png" width="800" alt="PC check"></p>
 
 - **Cards and drivers**: free RAM and disk, the driver, CUDA or OpenCL and the video memory of every card.
-- **Which coins run**: an estimate for every coin on the chosen card by the rules of ForgeMiner 2.2.0 (architecture, driver, memory).
+- **Which coins run**: an estimate for every coin on the chosen card by the rules of ForgeMiner 2.2.1 (architecture, driver, memory).
 - **Overclock conflicts**: other GPU tools that are running and the offsets that are set now.
 - **Report**: a text file for support, without profiles, passwords or wallets.
 - **Updates**: Studio checks the ForgeMiner releases and downloads the new Windows package with its SHA-256 checked, into a new folder next to it; nothing is replaced.
 
 ## Coins
 
-Pearl (PRL), QubitCoin (QTC), Ravencoin (RVN), Quai (QUAI), Neurai (XNA), Cryptix, BTX, Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX), NEB and Parallax (LAX): every coin of ForgeMiner 2.2.0, with their pools, calculator data and markets.
+Pearl (PRL), QubitCoin (QTC), Ravencoin (RVN), Quai (QUAI), Neurai (XNA), Cryptix, BTX, Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX), NEB, Parallax (LAX) and z0 (Z0): every coin of ForgeMiner 2.2.1, with their pools and calculator data, and the markets where each trades.
 
 ## Requirements
 
 - Windows 10 or 11, 64-bit, with .NET Framework 4.8 (part of Windows 10 and 11).
 - An NVIDIA card (Pascal to RTX 50 and CMP, driver 580+) or an AMD Radeon (RX 400 to RX 9000), as for [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner#supported-gpus).
 - Administrator rights for the overclock; without them the Overclock page only reads the cards.
-- `forge.exe` 2.2.0 for the memory locks, voltage, XBAR and MSVDD and the 2.2.0 options (it is in the archive). An older ForgeMiner from 2.1.5 still mines from Studio, and Studio says which setting needs the newer one.
+- `forge.exe` 2.2.1 for z0, and 2.2.0 or newer for the memory locks, voltage, XBAR and MSVDD and the 2.2.0 options (2.2.1 is in the archive). An older ForgeMiner from 2.1.5 still mines from Studio, and Studio says which setting needs the newer one.
 
 ## Verify the download
 

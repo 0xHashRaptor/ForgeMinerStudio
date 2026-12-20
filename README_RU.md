@@ -8,7 +8,7 @@
 <p align="center"><b>Программа для Windows к <a href="https://github.com/0xHashRaptor/ForgeMiner">ForgeMiner</a>: выбери монету, пул и кошелёк и майни без батников, смотри каждую карту вживую, разгоняй с майнингом и без и смотри, что каждая монета приносит на твоих картах.</b></p>
 
 <p align="center">
-  <a href="https://github.com/0xHashRaptor/ForgeMinerStudio/releases"><img src="assets/badge_version.svg" alt="version 2.2.0"></a>
+  <a href="https://github.com/0xHashRaptor/ForgeMinerStudio/releases"><img src="assets/badge_version.svg" alt="version 2.2.1"></a>
   <a href="#скачать"><img src="assets/badge_platform.svg" alt="platform: Windows 10 | 11"></a>
   <a href="#требования"><img src="assets/badge_gpu.svg" alt="GPU: NVIDIA Pascal–RTX 50 + CMP | AMD RX 400–9000"></a>
 </p>
@@ -53,14 +53,14 @@ ForgeMiner Studio собирает всё, что умеет ForgeMiner, в од
 
 - **Майнит сам `forge.exe`**, точно так же, как из батника. Studio его настраивает, запускает, останавливает и возвращает настройки карт.
 - **При открытии Studio только читает карты.** Майнинг запускается и настройки меняются, только когда ты нажмёшь **Запустить** или **Применить**.
-- **Та же версия, что у ForgeMiner.** Studio 2.2.0 идёт с ForgeMiner 2.2.0, и с каждым новым релизом ForgeMiner выходит Studio с тем же номером.
+- **Та же версия, что у ForgeMiner.** Studio 2.2.1 идёт с ForgeMiner 2.2.1, и с каждым новым релизом ForgeMiner выходит Studio с тем же номером.
 - Русский и английский, светлая и тёмная тема. При первом запуске Studio говорит по-русски на русской Windows и по-английски на остальных; переключатель внизу меню меняет язык в любой момент.
 
 ## Скачать
 
 [**Релизы**](https://github.com/0xHashRaptor/ForgeMinerStudio/releases) → `ForgeMinerStudio-<версия>-windows.zip`. Распакуй в любую папку и запусти `ForgeMinerStudio.exe`.
 
-**Версия 2.2.0:** [ForgeMinerStudio-2.2.0-windows.zip](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.0/ForgeMinerStudio-2.2.0-windows.zip) · [SHA256SUMS](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.0/SHA256SUMS) · [что нового](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/tag/v2.2.0)
+**Версия 2.2.1:** [ForgeMinerStudio-2.2.1-windows.zip](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.1/ForgeMinerStudio-2.2.1-windows.zip) · [SHA256SUMS](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/download/v2.2.1/SHA256SUMS) · [что нового](https://github.com/0xHashRaptor/ForgeMinerStudio/releases/tag/v2.2.1)
 
 Внутри — Studio, инструкции и майнер, который она запускает, байт в байт из официального релиза [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) для Windows той же версии:
 
@@ -89,7 +89,7 @@ ForgeMiner Studio собирает всё, что умеет ForgeMiner, в од
 
 <p align="center"><img src="assets/screens/ru/setup.png" width="800" alt="Настройка майнинга"></p>
 
-- **Просто**: 16 монет, у каждого пула все серверы, регионы и порты TCP / TLS, самый быстрый сервер выбирается сам (или вручную), кошелёк и разгон карты, который майнер ставит при запуске и снимает при остановке.
+- **Просто**: 17 монет, у каждого пула все серверы, регионы и порты TCP / TLS, самый быстрый сервер выбирается сам (или вручную), кошелёк и разгон карты, который майнер ставит при запуске и снимает при остановке.
 - **Подробно**: все параметры ForgeMiner на одном экране: разгон и кулеры по каждой карте, температурные пределы, автотюнер, NEB со второй монетой и её долей времени, сторож зависшей карты (`--watchdog`), доля GPU для ПК, за которым работают (`--gpu-usage`), предел видеопамяти (`--vram-limit`), частота монитора на время майнинга (`--display-hz`), API и другое.
 - **Профили**: сохрани настройку в файл `.forgeoc` и запускай её с Главной одним нажатием или выгрузи в `.bat`, чтобы запускать без Studio.
 
@@ -148,21 +148,21 @@ ForgeMiner Studio собирает всё, что умеет ForgeMiner, в од
 <p align="center"><img src="assets/screens/ru/health.png" width="800" alt="Проверка ПК"></p>
 
 - **Карты и драйверы**: свободная ОЗУ и место на диске, драйвер, CUDA или OpenCL и видеопамять каждой карты.
-- **Какие монеты пойдут**: оценка для каждой монеты на выбранной карте по правилам ForgeMiner 2.2.0 (архитектура, драйвер, память).
+- **Какие монеты пойдут**: оценка для каждой монеты на выбранной карте по правилам ForgeMiner 2.2.1 (архитектура, драйвер, память).
 - **Конфликты разгона**: другие запущенные программы для видеокарт и смещения, которые стоят сейчас.
 - **Отчёт**: текстовый файл для поддержки, без профилей, паролей и кошельков.
 - **Обновления**: Studio проверяет релизы ForgeMiner и скачивает новый пакет для Windows с проверкой SHA-256 в новую папку рядом с собой; ничего не заменяется.
 
 ## Монеты
 
-Pearl (PRL), QubitCoin (QTC), Ravencoin (RVN), Quai (QUAI), Neurai (XNA), Cryptix, BTX, Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX), NEB и Parallax (LAX) — все монеты ForgeMiner 2.2.0, с их пулами, данными для калькулятора и биржами.
+Pearl (PRL), QubitCoin (QTC), Ravencoin (RVN), Quai (QUAI), Neurai (XNA), Cryptix, BTX, Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX), NEB, Parallax (LAX) и z0 (Z0) — все монеты ForgeMiner 2.2.1, с их пулами, данными для калькулятора и биржами, где монета торгуется.
 
 ## Требования
 
 - Windows 10 или 11, 64-bit, с .NET Framework 4.8 (входит в Windows 10 и 11).
 - Карта NVIDIA (от Pascal до RTX 50 и CMP, драйвер 580+) или AMD Radeon (от RX 400 до RX 9000), как для [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/blob/main/README_RU.md).
 - Права администратора для разгона; без них страница «Разгон» только читает карты.
-- `forge.exe` 2.2.0 для локов памяти, напряжения, XBAR и MSVDD и параметров 2.2.0 (он есть в архиве). Более старый ForgeMiner от 2.1.5 тоже майнит из Studio, а Studio подскажет, какой настройке нужна новая версия.
+- `forge.exe` 2.2.1 для z0, а для локов памяти, напряжения, XBAR и MSVDD и параметров 2.2.0 — 2.2.0 или новее (2.2.1 есть в архиве). Более старый ForgeMiner от 2.1.5 тоже майнит из Studio, а Studio подскажет, какой настройке нужна новая версия.
 
 ## Проверка загрузки
 
